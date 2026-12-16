@@ -1,0 +1,20 @@
+name = "c41b_ambidextrous_sofa"
+version = "0.1.0"
+defaultTargets = ["Challenge", "Solution", "AxiomAudit"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "C41b"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "AxiomAudit"
